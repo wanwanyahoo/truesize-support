@@ -1,0 +1,31 @@
+{
+  "app": "PrintCaliper",
+  "source_build": "1.0.2 App integration test in iPhone 17 Pro Max Simulator",
+  "method": "Read actual PDF MediaBox, photo clipping rectangles and distinct image XObjects, and separately compare the saved App layout.",
+  "pdf_sha256": "236649a35da9b97cef04eefa9fb3177ffabaa478b4949e36d6f48cafa310a9ec",
+  "paper": "letter",
+  "page_points": [
+    612.0,
+    792.0
+  ],
+  "photo_count": 2,
+  "distinct_pdf_images": true,
+  "page_count": 1,
+  "image_frame_points": [
+    [
+      432.0,
+      288.0
+    ],
+    [
+      288.0,
+      432.0
+    ]
+  ],
+  "margin_mm": 5,
+  "gutter_mm": 3,
+  "physical_print_verified": false,
+  "photo_credits": [
+    "Kampus Production / Pexels 6182109",
+    "Alexander Mass / Pexels 20811237"
+  ]
+}
